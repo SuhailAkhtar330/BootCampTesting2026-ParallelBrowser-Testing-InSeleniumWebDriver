@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Edge(failed)">
+    <parameter name="browserName" value="Edge"/>
+    <classes>
+      <class name="com.ParallelBrowserTesting.ParallelTestDemo">
+        <methods>
+          <include name="BrowserTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.ParallelBrowserTesting.ParallelTestDemo -->
+    </classes>
+  </test> <!-- Edge(failed) -->
+  <test thread-count="5" parallel="tests" name="Chrome(failed)">
+    <parameter name="browserName" value="Chrome"/>
+    <classes>
+      <class name="com.ParallelBrowserTesting.ParallelTestDemo">
+        <methods>
+          <include name="BrowserTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.ParallelBrowserTesting.ParallelTestDemo -->
+    </classes>
+  </test> <!-- Chrome(failed) -->
+  <test thread-count="5" parallel="tests" name="Firefox(failed)">
+    <parameter name="browserName" value="Firefox"/>
+    <classes>
+      <class name="com.ParallelBrowserTesting.ParallelTestDemo">
+        <methods>
+          <include name="BrowserTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.ParallelBrowserTesting.ParallelTestDemo -->
+    </classes>
+  </test> <!-- Firefox(failed) -->
+</suite> <!-- Failed suite [Suite] -->
